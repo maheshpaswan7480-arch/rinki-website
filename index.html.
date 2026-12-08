@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rinki.com</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#dff4ff,#ffe4f1);color:#66516b}
+header{background:white;padding:18px;text-align:center;position:sticky;top:0}
+h1{color:#bd70a5}
+main{max-width:650px;margin:25px auto;padding:15px}
+section{background:white;padding:22px;border-radius:20px;margin:20px 0}
+.item{display:flex;justify-content:space-between;padding:17px 5px;border-bottom:1px solid #f5dce9;font-weight:bold}
+.price{color:#d66ba5}
+button{background:#dff4ff;border:0;padding:13px 22px;border-radius:20px;color:#765b83;font-weight:bold;font-size:16px}
+#story{display:none;background:#fff0f7;padding:18px;border-radius:15px;line-height:1.8}
+</style>
+</head>
+<body>
+<header><h1>Rinki.com ♡</h1>Sky Blue • Pink • White</header>
+<main>
+<section>
+<h2>Our Items ✨</h2>
+<div class="item"><span>řìɲƙì</span><span class="price">₹2</span></div>
+<div class="item"><span>Bajaj rinki</span><span class="price">₹2.5</span></div>
+<div class="item"><span>PS5</span><span class="price">₹1.5</span></div>
+</section>
+<section>
+<h2>Our Story ♡</h2>
+<button onclick="document.getElementById('story').style.display=document.getElementById('story').style.display==='block'?'none':'block'">Read Story ↓</button>
+<div id="story">
+<p>Ek chhoti bachchi thi jiska naam Rinki tha. Uske baap ki paan ki dukaan thi aur woh gareeb the. Isliye paan wale ne Rinki ki shaadi ek hatkatele Avinash se kara di, jiska ek haath kata hua tha. Phir woh wahin rehne lagi. Uske baad woh governor ke saath rehne lagi. Tab uska ek bachcha hua, jiska naam Anjan tha. Phir woh teen ladkon ke saath Carrom khelti thi.</p>
+</div>
+</section>
+<footer style="text-align:center">Made with love ♡</footer>
+</main>
+</body>
+</html>
